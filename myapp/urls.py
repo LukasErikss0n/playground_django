@@ -1,6 +1,9 @@
+from tkinter.font import names
+
 from django.urls import path
-from .views import home
+from . import views
 
 urlpatterns = [
-    path('', home, name='home'),
+    path('', views.login_view, name='login'),
+    path('home/', views.home_view, name="home"),
 ]

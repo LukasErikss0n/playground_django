@@ -1,0 +1,13 @@
+:root {
+    --primary-color: #8b5cf6;
+    --primary-hover: #7c3aed;
+
+    --card-bg: #020617;
+    --card-radius: 16px;
+
+    --text-color: #e5e7eb;
+    --form-label: #ffff;/*9ca3af;*/
+
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    --form-input-field: #020617
+}

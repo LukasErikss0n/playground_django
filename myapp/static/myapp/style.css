@@ -1,0 +1,118 @@
+/* ======================================
+   DARK THEME COLORS – CHANGE HERE
+   ====================================== */
+:root {
+    --primary-color: #8b5cf6;
+    --primary-hover: #7c3aed;
+
+    --card-bg: #020617;
+    --card-radius: 16px;
+
+    --text-color: #e5e7eb;
+    --muted-text: #9ca3af;
+
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+/* ======================================
+   ANIMATED BACKGROUND
+   ====================================== */
+
+/* Apply to: <body class="bg-gradient"> */
+.bg-gradient {
+    margin: 0;
+    background: linear-gradient(
+        130deg,
+        #0f172a,
+        #1e293b,
+        #111827,
+        #0f172a
+    )!important;
+    background-size: 300% 300%;
+    background-position: 0% 50%;
+    animation: gradientMove 2s ease-in-out infinite ;
+    min-height: 100vh;
+}
+
+/* Move the gradient slowly left → right → left */
+@keyframes gradientMove {
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ======================================
+   LOGIN CARD
+   ====================================== */
+
+.login-card {
+    width: 380px;
+    background: var(--card-bg);
+    border-radius: var(--card-radius);
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(148, 163, 184, 0.3);
+    animation: fadeIn 0.4s ease;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.login-card h2 {
+    color: var(--text-color);
+}
+.login-card img{
+    width: 90px;            /* change this to whatever size looks best */
+    height: auto;           /* keeps aspect ratio */
+    display: block;
+    margin: 0 auto 10px;    /* center + spacing */
+    filter: drop-shadow(0 0 6px rgba(0,0,0,0.5)) !important; /* optional effect */
+    !important;
+}
+
+/* Labels & helper text */
+.form-label {
+    color: var(--muted-text);
+}
+
+/* Inputs */
+.form-control {
+    background-color: #020617;
+    border: 1px solid #4b5563;
+    color: var(--text-color);
+}
+
+.form-control::placeholder {
+    color: #6b7280;
+}
+
+.form-control:focus {
+    background-color: #020617;
+    color: var(--text-color);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.15rem rgba(139, 92, 246, 0.35);
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+}
+
+.btn-outline-secondary {
+    border-color: #4b5563;
+    color: var(--muted-text);
+}
+
+.btn-outline-secondary:hover {
+    background-color: #111827;
+    border-color: #6b7280;
+    color: var(--text-color);
+}
